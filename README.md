@@ -95,11 +95,6 @@ The dataset contains height and weight measurements that are used to demonstrate
 
 ---
 
-## 🏁 Conclusion
-
-Percentile-based outlier treatment is an effective method for identifying and handling extreme observations. By defining percentile thresholds and applying trimming or capping strategies, we can create cleaner datasets that are more suitable for data analysis and machine learning applications.
-
----
 
 ## 💻 Technologies Used
 
@@ -108,3 +103,9 @@ Percentile-based outlier treatment is an effective method for identifying and ha
 * NumPy
 * Matplotlib
 * Seaborn
+
+---
+
+## 🏁 Conclusion
+
+Percentile-based outlier treatment is an effective method for identifying and handling extreme observations. By defining percentile thresholds and applying trimming or capping strategies, we can create cleaner datasets that are more suitable for data analysis and machine learning applications.
