@@ -2,7 +2,7 @@
 
 A practical Python project demonstrating how to identify and handle outliers using percentile-based statistical techniques, with trimming and capping methods.
 
-## 📌 Project Overview
+## Project Overview
 
 Outliers are observations that differ significantly from the majority of values in a dataset. They can affect statistical analysis, distort feature distributions, and influence the performance of certain machine learning algorithms.
 
@@ -15,7 +15,7 @@ For example, the 1st and 99th percentiles can be used to define an acceptable ra
 
 The project uses the `weight-height.csv` dataset to demonstrate the concepts and examine how outlier treatment affects data distributions.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Understand the concept of outliers and their impact on datasets.
 - Learn percentile-based outlier detection.
@@ -25,7 +25,7 @@ The project uses the `weight-height.csv` dataset to demonstrate the concepts and
 - Compare data distributions before and after treatment.
 - Understand when percentile-based treatment can be useful in data preprocessing.
 
-## 📂 Dataset
+## Dataset
 
 **Dataset:** `weight-height.csv`
 
@@ -33,7 +33,7 @@ The dataset contains height and weight measurements and is used to demonstrate o
 
 Before applying any treatment, it is important to explore the dataset, understand its feature distributions, and identify potentially extreme observations.
 
-## 📖 Concepts Covered
+## Concepts Covered
 
 ### 1. Outlier Detection
 
@@ -77,7 +77,7 @@ Capping replaces values outside the selected boundaries with the corresponding p
 **Limitation:**
 - Multiple observations may receive the same boundary value, changing the feature distribution.
 
-## ⚙️ Project Workflow
+## Project Workflow
 
 ### Step 1: Data Loading and Exploration
 - Import the required Python libraries.
@@ -152,7 +152,7 @@ Possible comparisons include:
 - Number of observations retained after trimming.
 - Changes in minimum and maximum values.
 
-## 📊 Techniques Compared
+## Techniques Compared
 
 | Aspect | Trimming | Capping |
 |---|---|---|
@@ -162,7 +162,7 @@ Possible comparisons include:
 | Extreme values | Excluded | Limited to boundaries |
 | Main consideration | Potential information loss | Changes to the distribution |
 
-## 🔍 Key Learnings
+## Key Learnings
 
 - Percentiles provide a straightforward way to define acceptable numerical ranges.
 - Percentile-based detection is flexible because the threshold levels can be selected according to the dataset.
@@ -171,7 +171,7 @@ Possible comparisons include:
 - The impact of outlier treatment should be evaluated through statistical summaries and visualizations.
 - Not every extreme observation is an error; domain knowledge is important before removing or modifying data.
 
-## ⚖️ Advantages and Limitations
+## Advantages and Limitations
 
 ### Advantages
 - Simple and easy to understand.
@@ -187,7 +187,7 @@ Possible comparisons include:
 - Extreme but valid observations may be incorrectly treated as outliers.
 - Percentile-based treatment may not be suitable for every dataset or feature distribution.
 
-## 🛠️ Technologies and Libraries
+## Technologies and Libraries
 
 - **Python** – Core programming language.
 - **Pandas** – Data loading and manipulation.
@@ -195,7 +195,7 @@ Possible comparisons include:
 - **Matplotlib** – Data visualization.
 - **Seaborn** – Statistical visualization.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -223,7 +223,7 @@ Open the project notebook or Python file in Jupyter Notebook, JupyterLab, or an 
 
 Ensure that `weight-height.csv` is available at the dataset path expected by the code.
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 percentile-outlier-treatment/
@@ -235,7 +235,7 @@ percentile-outlier-treatment/
 
 *Note: Update the notebook filename and project structure above to match the actual files in the repository.*
 
-## 🏁 Conclusion
+## Conclusion
 
 This project demonstrates how percentile-based methods can be used to detect and handle extreme observations during data preprocessing.
 
