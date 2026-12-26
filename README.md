@@ -242,9 +242,3 @@ This project demonstrates how percentile-based methods can be used to detect and
 By calculating percentile boundaries and applying trimming or capping, we can explore different ways of managing outliers while understanding their effects on the dataset.
 
 The project provides practical exposure to an important data preprocessing concept used in exploratory data analysis and machine learning workflows.
-
----
-
-**Author:** Mani Ratan
-
-**GitHub:** [mani787060](https://github.com/mani787060)
